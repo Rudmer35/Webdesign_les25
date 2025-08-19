@@ -1,0 +1,43 @@
+.carousel-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  width: 1200px;
+  height: 1000px;
+  margin: auto;
+}
+
+.carousel {
+  display: flex;
+  transition: transform 0.5s ease;
+  width: 100%;
+}
+
+.carousel-slide {
+  min-width: 100%;
+  border: none;
+  flex-shrink: 0;
+}
+
+body {
+    margin: auto;
+    background-color: dimgray;
+    text-align: center;
+}
+
+iframe {
+  background: transparent;
+  height: 900px;
+}
+
+.knoplink {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: lightgray;
+  color: black;
+  border-radius: 6px;
+  padding: 3px;
+  margin: auto;
+}
